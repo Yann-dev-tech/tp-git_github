@@ -1,1 +1,4 @@
 Bonjour Git
+Ligne ajoutée sur ma-branche
+Nouvelle foncionnalite
+Nouvelle foncionnalite
