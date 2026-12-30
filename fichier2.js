@@ -1,1 +1,1 @@
-console.log('Init');
+function feature() { return true; }
